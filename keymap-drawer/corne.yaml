@@ -122,7 +122,7 @@ layers:
   - PAGE UP
   - END
   - Sft+]
-  - ''
+  - '&studio_unlock'
   - {t: ▽, type: trans}
   - {t: ▽, type: trans}
   - {type: held}
