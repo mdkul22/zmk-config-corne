@@ -1,4 +1,4 @@
-layout: {qmk_keyboard: corne_rotated, layout_name: LAYOUT_split_3x6_3}
+layout: {zmk_keyboard: corne}
 layers:
   main:
   - '`'
@@ -37,7 +37,7 @@ layers:
   - .
   - {t: /, h: RCTRL}
   - '='
-  - {t: Ctl+A, h: LCTRL}
+  - {t: Ctl+A, h: (LCTRL)}
   - {t: SPACE, h: numsym}
   - {t: ESCAPE, h: navctrl}
   - {t: ENTER, h: navctrl}
@@ -113,7 +113,7 @@ layers:
   - ''
   - BT PRV
   - LCTRL
-  - ''
+  - Ctl+Alt+D
   - LEFT ALT
   - ''
   - LEFT GUI
